@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. **EXUCARTGEOM-1**
+2. **HYDRFORMPROC-2**
+3. **MODENUME-2**
+4. **CAMPTERRENVI-3**
+5. **PHYSGLOB-2**
 
 ---
 
@@ -24,10 +24,10 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| **EXUCARTGEOM-1** | Rapport explicatif et carte géomorphologique - Septembre 2026 | Choix sur la methode de description | [Rapport](content/other/Rapport_cartographie_géomorphologique_Keller_Yann.pdf) - [Carte](https://github.com/Yannklr/portfolio/blob/8289027c5f3f2e9fe9d1eb26b553dbfe978e784e/content/other/Carte_geomorpho.pdf) |
+| **HYDRFORMPROC-2**  | Travail pratique (rapport avec code en annexe) - Octobre 2026 | Choix sur l'esthétique des représentations visuelles | [Rapport](content/other/TP.pdf) |
+|  **MODENUME-2** | Exercices effectués durant l'année - Automne 2025 | Choix sur l'architechture du code | [Exercices](content/other/exercices_mn.zip) |
+|  Enseignement sportif | Attestation de formation Swiss Tennis - Mars 2022 | Choix sur les exercices à donner | [Attestation](content/other/Attestation_swisstennis.pdf) |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
