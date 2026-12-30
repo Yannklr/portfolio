@@ -20,7 +20,7 @@ site:
     hide_footer_links: true
     # favicon: favicon.ico
     logo: content/other/site_logo.jpg
-    logo_text: "Yann KELLER"
+    logo_text: "Yann Keller"
   nav: []
   parts: 
     footer: []
