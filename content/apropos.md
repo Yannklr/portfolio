@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en sciences de l'environnement à l'**UNIL**, avec un intérêt particulier pour la géophysique, la géomorphologie et la glaciologie.
+Je suis étudiant(e) en bachelor en sciences de l'environnement à l'**UNIL**, avec un intérêt particulier pour **la géophysique**, **la géomorphologie** et **la glaciologie**.
